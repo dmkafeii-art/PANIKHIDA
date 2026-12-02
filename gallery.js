@@ -12,7 +12,24 @@ if (gallery && frames.length > 1) {
   const pauseButton = toolbar.querySelector('[data-gallery-pause]');
   const toggleButton = toolbar.querySelector('[data-gallery-toggle]');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let selected = 0;
+  const lastPhotoKey = 'panikhida:gallery:last-photo:v1';
+
+  function chooseStartPhoto() {
+    let previous = -1;
+    try {
+      const saved = localStorage.getItem(lastPhotoKey);
+      const index = saved === null ? -1 : Number(saved);
+      if (Number.isInteger(index) && index >= 0 && index < frames.length) previous = index;
+    } catch {
+      // The gallery still opens on a random photo without browser storage.
+    }
+    const choices = frames.length - (previous < 0 ? 0 : 1);
+    let index = Math.floor(Math.random() * choices);
+    if (previous >= 0 && index >= previous) index++;
+    return index;
+  }
+
+  let selected = chooseStartPhoto();
   let viewed = 0;
   let showingAll = false;
   let paused = reducedMotion.matches;
@@ -31,6 +48,13 @@ if (gallery && frames.length > 1) {
     toggleButton.setAttribute('aria-expanded', String(showingAll));
     pauseButton.textContent = paused ? 'Play rotation' : 'Pause rotation';
     pauseButton.setAttribute('aria-pressed', String(paused));
+    if (!showingAll) {
+      try {
+        localStorage.setItem(lastPhotoKey, String(selected));
+      } catch {
+        // Browser storage is optional.
+      }
+    }
   }
 
   function updateTimer() {
