@@ -6,13 +6,13 @@
 <meta name="description" content="PANIKHIDA. Slavic darkwave from New York. Listen to the band's 2007 recordings.">
 <meta name="theme-color" content="#100d0e">
 <title>PANIKHIDA | New York, 2007</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script defer src="lyrics-timing.js?v=1"></script>
 <script defer src="player.js?v=4"></script>
-<script defer src="gallery.js?v=1"></script>
+<script defer src="gallery.js?v=2"></script>
 </head>
 <body>
-<header class="mast"><a href="#top" class="mast-logo" aria-label="PANIKHIDA home"><span class="band-mark" aria-hidden="true"></span></a><nav aria-label="Site"><a href="#recordings">Recordings</a><a href="#band">Band</a><a href="#gallery">Gallery</a></nav></header>
+<header class="mast"><a href="#top" class="mast-logo" aria-label="PANIKHIDA home"><span class="band-mark" aria-hidden="true"></span></a><nav aria-label="Site"><a href="#recordings">Recordings</a><a href="#band">Band</a><a href="#news">News</a><a href="#gallery">Gallery</a></nav></header>
 <main id="top">
 <section class="hero" aria-labelledby="title">
 <div class="hero-inner">
@@ -494,9 +494,37 @@ I’ll be here.
 <dl><div><dt>Rodion</dt><dd>Lead vocals</dd></div><div><dt>Anya Morozova</dt><dd>Bass, vocals</dd></div><div><dt>Kostya Vedenin</dt><dd>Synthesizers, drum machines</dd></div></dl>
 </section>
 </div>
+<section id="news" class="news" aria-labelledby="news-title">
+<p class="label">From the basement</p>
+<h2 id="news-title">News</h2>
+<div class="news-list">
+<article class="news-item">
+<p class="news-kicker">Recordings</p>
+<h3>Six songs from the New York sessions</h3>
+<p>The recordings are here. Listen through the set and follow the lyrics as each song plays.</p>
+<a href="#recordings">Listen to the recordings <span aria-hidden="true">↗</span></a>
+</article>
+<article class="news-item">
+<p class="news-kicker">Photo archive</p>
+<h3>New photographs in the gallery</h3>
+<p>Onstage, backstage, with the choir, and out in New York after the lights come up. All twelve photographs are together below.</p>
+<a href="#gallery">See the gallery <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+</section>
 <section id="gallery" class="gallery" aria-labelledby="gallery-title">
 <h2 id="gallery-title">Gallery</h2>
-<div class="gallery-grid">
+<div class="gallery-toolbar" hidden>
+<div class="gallery-controls" data-carousel-controls>
+<button type="button" data-gallery-step="-1" aria-label="Previous photo">‹</button>
+<span class="gallery-count" aria-live="off"></span>
+<button type="button" data-gallery-step="1" aria-label="Next photo">›</button>
+<button type="button" data-gallery-pause aria-pressed="false">Pause rotation</button>
+</div>
+<button type="button" data-gallery-toggle aria-controls="gallery-grid" aria-expanded="false">View all photos</button>
+<span class="gallery-announcement" role="status" aria-live="polite"></span>
+</div>
+<div class="gallery-grid" id="gallery-grid" role="group" aria-label="Photographs">
 <figure class="gallery-frame">
 <a href="assets/gallery/basement.webp?v=2"><img src="assets/gallery/basement.webp?v=2" loading="lazy" decoding="async" alt="Rodion, Anya, and Kostya in their candlelit basement studio"></a>
 <figcaption>Basement rehearsals</figcaption>
