@@ -6,7 +6,8 @@ a:focus-visible{outline:2px solid var(--green);outline-offset:5px}
 .campaign-mast,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(5vw,1rem);font: .82rem/1.4 var(--mono);letter-spacing:.13em}
 .campaign-mast{position:relative;z-index:2;border-bottom:1px solid var(--line);background:#0b1110e8}
 .back-link{display:flex;align-items:center;gap:.7rem;color:#f69082;text-decoration:none;font-weight:bold}
-.mast-caption{color:var(--muted);text-align:right}
+.mast-caption{color:var(--muted);text-align:right;text-decoration:none}
+.mast-caption:hover{color:var(--green)}
 .campaign-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(750px,82svh);overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 69% 36%,#244936aa,transparent 43%),linear-gradient(120deg,#0b1110 22%,#14251e 68%,#080d0b)}
 .city-glow{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#0b1110 2%,transparent 70%),repeating-linear-gradient(102deg,transparent 0 9rem,#84bd9130 9.1rem 9.2rem,transparent 9.3rem 13rem);opacity:.75}
 .cityline{position:absolute;bottom:-1px;left:27%;right:0;height:36%;z-index:-1;opacity:.68;background:linear-gradient(0deg,#050a08 10%,transparent 100%),repeating-linear-gradient(90deg,#152a20 0 2.4%,transparent 2.4% 3%,#1e3528 3% 5.5%,transparent 5.5% 6.3%,#101f18 6.3% 8.2%,transparent 8.2% 9%);clip-path:polygon(0 70%,5% 70%,5% 38%,10% 38%,10% 60%,15% 60%,15% 17%,19% 17%,19% 54%,24% 54%,24% 32%,30% 32%,30% 70%,36% 70%,36% 42%,40% 42%,40% 59%,48% 59%,48% 25%,55% 25%,55% 51%,62% 51%,62% 11%,66% 11%,66% 52%,72% 52%,72% 39%,79% 39%,79% 61%,85% 61%,85% 30%,92% 30%,92% 57%,100% 57%,100% 100%,0 100%)}
@@ -17,9 +18,44 @@ h1,h2,p{margin:0}
 h1{font:normal clamp(3.25rem,10vw,8.8rem)/.95 Georgia,serif;letter-spacing:-.06em;text-shadow:0 3px 25px #08130ddd}
 h1 em{font-weight:normal;color:var(--green)}
 .intro{margin-top:2.2rem;font-size:clamp(1.1rem,2vw,1.5rem);color:var(--ink)}
-.chronicle-note{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,2.3fr);gap:2rem;max-width:1180px;margin:0 auto;padding:5rem 5% 6rem}
-.chronicle-note h2{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.15;margin:0 0 1rem}
-.chronicle-note p:last-child{color:var(--muted);max-width:43rem}
+.chapter-nav{display:flex;gap:clamp(1rem,4vw,3rem);padding:1rem max(5vw,1rem);border-bottom:1px solid var(--line);font:.8rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;overflow-x:auto;white-space:nowrap}
+.chapter-nav a{text-decoration:none;color:var(--muted)}
+.chapter-nav a:hover{color:var(--green)}
+.chronicle-note{display:grid;grid-template-columns:minmax(160px,1fr) minmax(0,2.3fr);gap:2rem;max-width:1180px;margin:0 auto;padding:5rem 5% 6rem;scroll-margin-top:1.5rem}
+.chronicle-note h2,.section-head h2{font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;margin:.4rem 0 1.5rem}
+.chronicle-note>div>p{color:var(--muted);max-width:43rem;margin:0 0 1.2rem}
+.chronicle-note strong,.sheriff strong{color:var(--ink)}
+.incident{max-width:43rem;margin-top:2.5rem;padding:1.5rem 1.8rem;border:1px solid var(--line);border-left:3px solid var(--green);background:#112017}
+.incident h3{font-size:clamp(1.4rem,2.5vw,2rem);line-height:1.2;margin:.8rem 0}
+.incident p:last-child{color:var(--muted)}
+.section-shell{width:min(1180px,90%);margin:0 auto;padding:5.5rem 0;scroll-margin-top:1.5rem}
+.section-head{max-width:44rem;margin-bottom:2.5rem}
+.section-head>p:last-child{color:var(--muted)}
+.coterie-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.person-card{min-height:13rem;padding:1.5rem;border:1px solid var(--line);background:linear-gradient(145deg,#17241b,#0d1511 75%)}
+.card-kicker{color:var(--green);font:.75rem/1.5 var(--mono);letter-spacing:.12em}
+.person-card h3,.ancilla-grid h3{font-size:clamp(1.45rem,2.5vw,2rem);line-height:1.15;margin:.85rem 0}
+.person-card>p:last-child,.ancilla-grid article>p:last-child{color:var(--muted)}
+.person-card a:hover{color:var(--green)}
+.court-section{background:#0e1913;border-block:1px solid var(--line)}
+.court-leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.leader-card{padding:2rem 1.6rem;border-top:2px solid var(--green);background:#15251b}
+.leader-card h3{font-size:clamp(1.7rem,2.8vw,2.6rem);line-height:1.1;margin:.8rem 0 1.2rem}
+.leader-card>p:last-child{color:var(--muted)}
+.court-roster{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2fr);gap:2rem;border-top:1px solid var(--line);margin-top:4rem;padding-top:2rem}
+.roster-intro{color:var(--muted);margin-top:.8rem}
+.court-roster ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.5rem;list-style:none;padding:0;margin:0}
+.court-roster li{border-top:1px solid var(--line);padding:.85rem 0 1rem}
+.court-roster li span{font-size:1.2rem}
+.court-roster li small{display:block;font:.72rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.court-roster li p{color:var(--muted);font-size:.95rem;margin-top:.35rem}
+.sheriff{display:grid;grid-template-columns:minmax(190px,1fr) minmax(0,2fr);gap:.25rem 2rem;max-width:100%;border-top:1px solid var(--line);padding-top:2rem;margin-top:2rem}
+.sheriff h3{font-size:2rem;line-height:1.1;margin:0}
+.sheriff p:last-child{grid-column:2;grid-row:1 / span 2;color:var(--muted);max-width:37rem}
+.ancilla-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem}
+.ancilla-grid article{border-top:1px solid var(--line);padding-top:1.3rem}
 footer{border-top:1px solid var(--line);color:var(--muted)}
 footer a:hover,.back-link:hover{color:var(--green)}
-@media(max-width:650px){.mast-caption{font-size:.65rem}.campaign-hero{min-height:70svh}.hero-copy{padding:4rem 0 5rem}.chronicle-note{grid-template-columns:1fr;padding-top:3rem}.cityline{left:8%;height:28%}}
+@media(max-width:900px){.coterie-grid,.ancilla-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.court-leaders{grid-template-columns:1fr 1fr}.leader-card:first-child{grid-column:1/-1}}
+@media(max-width:650px){.mast-caption{font-size:.65rem}.campaign-hero{min-height:70svh}.hero-copy{padding:4rem 0 5rem}.chronicle-note{grid-template-columns:1fr;padding-top:3rem}.cityline{left:8%;height:28%}.court-leaders,.court-roster,.sheriff{grid-template-columns:1fr}.leader-card:first-child{grid-column:auto}.sheriff p:last-child{grid-column:auto;grid-row:auto}.court-roster ul{grid-template-columns:1fr 1fr}.section-shell{padding:4rem 0}}
+@media(max-width:480px){.coterie-grid,.ancilla-grid,.court-roster ul{grid-template-columns:1fr}.person-card{min-height:0}.campaign-mast{font-size:.75rem}.mast-caption{max-width:7rem}.incident{padding:1.2rem}}
