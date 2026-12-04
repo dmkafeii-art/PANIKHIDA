@@ -164,9 +164,11 @@ function enableSingAlong(player, lyrics) {
     useAuto.hidden = !custom.length || !automatic.length;
   }
 
-  const initialMessage = automatic.length
-    ? 'Lyrics follow the recording where timing is available.'
-    : 'Sync once to highlight each line on replay.';
+  const initialMessage = source === 'assets/audio/i-dont-chase-i-call.mp3'
+    ? 'Draft timing is approximate. Use Adjust timing to fine-tune the lyrics by ear.'
+    : automatic.length
+      ? 'Lyrics follow the recording where timing is available.'
+      : 'Sync once to highlight each line on replay.';
   const savedMessage = 'Sing-along timing saved in this browser.';
   updateSyncLabel();
   status.textContent = custom.length ? savedMessage : initialMessage;
