@@ -22,4 +22,3 @@ Court portraits display as small squares cropped from the center top, so keep th
 - `hangar.webp` (The City page)
 - `refuge.webp` (The City page)
 - `yakuza-night.webp` (The City page)
-- `plantinta-press.webp` (Afterdark clipping, shown with a sepia filter)
