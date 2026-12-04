@@ -72,3 +72,7 @@ footer a{color:var(--red);white-space:nowrap}
   footer a{display:block;margin-top:1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.photo-slot{position:relative;display:grid;place-items:center;height:clamp(300px,40vw,460px);background:repeating-linear-gradient(135deg,#2b2622 0 14px,#332d28 14px 28px)}
+.photo-slot span{position:relative;max-width:22rem;padding:1rem;text-align:center;font:italic 1.1rem/1.45 Georgia,serif;color:#d8cfbf}
+.photo-slot::after{content:"";position:absolute;inset:0;background:var(--img,none) center/cover no-repeat;filter:sepia(.18) contrast(1.08)}
+.lead-photo .photo-slot+figcaption{border-top:0}
