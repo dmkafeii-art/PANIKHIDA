@@ -20,7 +20,7 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 
 | # | Task | Lead | Status |
 | --- | --- | --- | --- |
-| 7 | Player look, discography covers, member profiles | Nova | Proposed |
+| 7 | Player look, discography covers, member profiles | Nova | **In progress** (recordings visual pass) |
 | 8 | New York by Night portraits and places (slots in `assets/nybn/IMAGES.md`) | Nova | Proposed |
 | 9 | Press archive, tour archive, hidden Camarilla details | Nova, approved by Kafeii | Proposed |
 
