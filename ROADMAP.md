@@ -12,7 +12,7 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 | 2 | **Media Session**: track, artist and artwork on the lock screen; play, pause, next and previous from the phone | Flare | **Done** | `media-session.js`, separate from `player.js`. |
 | 3 | **Shuffle and repeat**; review auto-next and player states | Flare | Proposed | Auto-next exists. |
 | 4 | **Listening Mode**: full screen with timed lyrics and song art | Nova (design), Flare (sync engine) | Proposed | All seven tracks already have timed lyrics. |
-| 5 | **Streaming copies of the audio** (about 5 MB per MP3 today) | Flare | **Done** in `flare/streaming` | AAC 128 kbps copies in `assets/audio/stream/`, 28% smaller, same timing to the millisecond; `streaming.js` uses them when the browser can play AAC. Originals untouched. |
+| 5 | **Streaming copies of the audio** (about 5 MB per MP3 today) | Flare | **Done** (on `main`, PR #1) | AAC 128 kbps copies in `assets/audio/stream/`, 28% smaller, same timing to the millisecond; `streaming.js` uses them when the browser can play AAC. Originals untouched. |
 | 5b | **Lyric timing gaps**: lines without a cue do not light up (Dance with Me 55/56, Leave a Light 53/60, Your Coat 50/62, Your Heart Is Loud 45/54, We Know the Words 47/59, Where the Echo Ends 31/45) | Kafeii or Nova, by ear | Proposed | `node tests/lyrics-check.mjs` checks order, overlaps and line numbers. |
 | 6 | **Deep links** to each song and article | Flare | **Done** for songs | Each song already has an anchor: `index.html#dance`, `#light`, `#coat`, `#heart`, `#words`, `#echo`, `#chase`. |
 
@@ -20,7 +20,7 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 
 | # | Task | Lead | Status |
 | --- | --- | --- | --- |
-| 7 | Player look, discography covers, member profiles | Nova | **In progress** (recordings visual pass) |
+| 7 | Player look, discography covers, member profiles | Nova | Recording cards **done** (on `main`); covers and profiles next |
 | 8 | New York by Night portraits and places (slots in `assets/nybn/IMAGES.md`) | Nova | Proposed |
 | 9 | Press archive, tour archive, hidden Camarilla details | Nova, approved by Kafeii | Proposed |
 

@@ -15,9 +15,7 @@ Update this file when you stop working. Newest first.
 
 ## Open branches
 
-| Branch | Owner | What |
-| --- | --- | --- |
-| `flare/streaming` | Flare | Streaming copies of the audio and `streaming.js` (PR) |
+None. Everything is on `main` (streaming copies merged on 7 Dec, PR #1).
 
 ## 2026-12-07 (afternoon), Flare
 
