@@ -1,0 +1,20 @@
+# CHANGELOG.md
+
+Changes visitors would notice, newest first.
+
+## 2026-12-07
+
+- Every page has a WhatsApp and social link preview (band, New York by Night and *The New York Afterdark* each with its own image) and a favicon drawn from the band mark or the Camarilla mark. (Flare)
+- Shared working documents: AGENTS.md, CANON.md, DESIGN.md, ROADMAP.md, ASSETS.md, HANDOFF.md. (Flare)
+
+## 2026-12-04
+
+- New recording: "I Don't Chase, I Call".
+- *The New York Afterdark* Plantinta clipping kept photo-free.
+- New York by Night reworked: city board, leads, favours ledger, new type and skyline.
+
+## 2026-12-02 and 03
+
+- New York by Night: coterie, court, campaign sections, 2008 timeline, update after three sessions.
+- News section, rotating gallery, *The New York Afterdark* Broadway feature.
+- Approved gallery artwork; site and recording archive moved here.
