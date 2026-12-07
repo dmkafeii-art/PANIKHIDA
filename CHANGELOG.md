@@ -4,6 +4,8 @@ Changes visitors would notice, newest first.
 
 ## 2026-12-07
 
+- Recordings visual pass: individual dark analog session cards, larger track titles, more comfortable audio and lyric controls, and a warmer high-contrast synchronized lyric panel. Audio markup, player engine, lyrics, timings and media session unchanged. (Nova)
+
 - Lock-screen and headset controls: the phone shows the song, the band and the album, and its play, pause, next, previous and seek buttons work. (Flare)
 - Every page has a WhatsApp and social link preview (band, New York by Night and *The New York Afterdark* each with its own image) and a favicon drawn from the band mark or the Camarilla mark. (Flare)
 - Shared working documents: AGENTS.md, CANON.md, DESIGN.md, ROADMAP.md, ASSETS.md, HANDOFF.md. (Flare)
