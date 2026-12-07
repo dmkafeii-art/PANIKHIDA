@@ -1,7 +1,8 @@
 // Lyric timing check for PANIKHIDA. Run from the repository root: node tests/lyrics-check.mjs
 // For every recording on index.html it checks that lyrics-timing.js has cues, that cues are
 // in order and do not overlap, and that every cue points to a lyric line that exists.
-// Optional: pass --durations to also check that no cue runs past the end of the MP3 (needs ffprobe).
+// Optional: pass --durations to also check that no cue runs past the end of the MP3, and that each
+// streaming copy in assets/audio/stream/ lasts as long as its original (needs ffprobe).
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import vm from 'node:vm';
@@ -45,6 +46,11 @@ while ((match = trackRe.exec(html))) {
     const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', new URL(src, root).pathname]).toString());
     const last = Math.max(...cues.map(c => c[2] ?? c[0]));
     check(last <= seconds + 0.5, `${name}: last cue ${last.toFixed(1)} s within the recording (${seconds.toFixed(1)} s)`);
+    // the streaming copy (streaming.js) must last as long as the original, so the cues still fit
+    const copy = src.replace(/([^/]+)\.mp3$/, 'stream/$1.m4a');
+    let copySeconds = NaN;
+    try { copySeconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', new URL(copy, root).pathname]).toString()); } catch {}
+    check(Math.abs(copySeconds - seconds) < 0.1, `${name}: streaming copy ${copy.split('/').pop()} lasts ${Number.isNaN(copySeconds) ? 'missing' : copySeconds.toFixed(2) + ' s'} (original ${seconds.toFixed(2)} s)`);
   }
 }
 check(tracks === Object.keys(timings).length, `Every recording with timings is on the page (${tracks} tracks, ${Object.keys(timings).length} timing sets)`);

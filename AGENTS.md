@@ -40,6 +40,7 @@ Roles are specialisations, not limits. Priority when in doubt: Kafeii's instruct
 | --- | --- |
 | `index.html`, `style.css` | Band site |
 | `player.js` | Audio player: one track at a time, auto-advance, lyric highlighting |
+| `streaming.js` | Plays the lighter copies in `assets/audio/stream/` when the browser can play AAC; falls back to the original MP3. `index.html` keeps pointing at the originals. |
 | `media-session.js` | Lock-screen, headset and car controls (Media Session API); reads the same `<audio>` elements |
 | `tests/lyrics-check.mjs` | Lyric timing check: `node tests/lyrics-check.mjs` (add `--durations` to compare with the MP3 lengths; needs ffprobe) |
 | `lyrics-timing.js` | Lyric cues per track: `[start seconds, line index, end seconds]` |

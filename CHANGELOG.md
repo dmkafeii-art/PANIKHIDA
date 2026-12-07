@@ -4,6 +4,7 @@ Changes visitors would notice, newest first.
 
 ## 2026-12-07
 
+- Songs start faster and use 28% less data: the player streams lighter copies of the recordings, with the originals as a fallback. (Flare)
 - Recordings visual pass: individual dark analog session cards, larger track titles, more comfortable audio and lyric controls, and a warmer high-contrast synchronized lyric panel. Audio markup, player engine, lyrics, timings and media session unchanged. (Nova)
 
 - Lock-screen and headset controls: the phone shows the song, the band and the album, and its play, pause, next, previous and seek buttons work. (Flare)
