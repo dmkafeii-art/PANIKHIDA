@@ -127,3 +127,27 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
   .gallery-toolbar [data-gallery-toggle]{width:100%}
 }
 @media(prefers-reduced-motion:reduce){.gallery-grid.is-carousel .gallery-frame:not([hidden]){animation:none}}
+
+
+/* Nova: New York Sessions / dark analog recording archive. */
+#recordings .tracks{display:grid;gap:14px;margin-top:22px}
+#recordings .track{min-width:0;position:relative;padding:clamp(16px,3vw,24px);background:linear-gradient(145deg,#211519,#151012 75%);border:1px solid var(--line);box-shadow:0 6px 18px #0003}
+#recordings .track:last-child{border-bottom:1px solid var(--line)}
+#recordings .track-heading{grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:12px}
+#recordings .track-heading>span{display:grid;place-items:center;width:42px;height:42px;border:1px solid #765057;color:var(--accent);font-size:13px;font-variant-numeric:tabular-nums;background:#2a1a20}
+#recordings .track-heading h3{margin:0;font-size:clamp(22px,3vw,31px);line-height:1.15;overflow-wrap:anywhere}
+#recordings .track-heading time{font-variant-numeric:tabular-nums;white-space:nowrap}
+#recordings .track audio{height:46px;margin-top:16px;max-width:100%;color-scheme:dark}
+#recordings .lyrics{margin-top:14px;border-top:1px solid var(--line)}
+#recordings .lyrics summary{min-height:44px;display:flex;align-items:center;justify-content:space-between;list-style:none;letter-spacing:.1em;text-transform:uppercase}
+#recordings .lyrics summary::-webkit-details-marker{display:none}
+#recordings .lyrics summary::after{content:"+";font-size:20px}
+#recordings .lyrics[open] summary::after{content:"−"}
+#recordings .track:has(.lyrics[open]){border-color:#b87980;box-shadow:inset 3px 0 #b87980,0 8px 28px #0004}
+#recordings .lyric-sheet{max-height:min(55vh,32rem);padding:clamp(14px,2vw,24px);background:#120d10;overscroll-behavior:contain;border:1px solid #553136;font:400 clamp(16px,2vw,20px)/1.8 Georgia,serif}
+#recordings .lyric-line{padding:2px 10px;color:#c6ada8}
+#recordings .lyric-line[aria-current="true"]{background:linear-gradient(90deg,#63303d,#331b23);color:#fff0e4;border-left-color:var(--accent);text-shadow:0 1px 8px #f690822c}
+#recordings .lyric-tools button{min-height:44px}
+#recordings .lyric-tools{margin:0 0 10px}
+@media(max-width:540px){#recordings .track-heading{grid-template-columns:32px minmax(0,1fr) auto;gap:9px}#recordings .track-heading>span{width:32px;height:36px}#recordings .track-heading h3{font-size:23px}#recordings .track-heading time{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#recordings .track,#recordings .lyric-line{transition:none}}
