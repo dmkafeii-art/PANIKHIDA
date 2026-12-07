@@ -65,3 +65,7 @@ Noir green: night-green panels, mint accent, blood red for danger, amber for war
 - Band mark: an Orthodox cross inside a diamond, drawn in CSS (`.band-mark` in `style.css`), coral `--accent`.
 - Camarilla mark: `assets/camarilla.svg`, used as a CSS mask in mint green.
 - Favicons in `assets/icons/` are rendered from these two marks.
+
+## Recording cards (Nova)
+
+Recordings visual pass: individual dark analog session cards, larger track titles, more comfortable audio and lyric controls, and a warmer high-contrast synchronized lyric panel. Audio markup, player engine, lyrics, timings and media session unchanged.
