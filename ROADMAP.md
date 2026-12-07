@@ -9,11 +9,12 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 | # | Task | Lead | Status | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | **Persistent player**: music keeps playing while you move between pages | Flare (engine), Nova (look) | Proposed | Today each page is a separate document, so playback stops on navigation. Needs a single-page shell or same-document navigation for the band pages. |
-| 2 | **Media Session**: track, artist and artwork on the lock screen; play, pause, next and previous from the phone | Flare | Proposed | |
+| 2 | **Media Session**: track, artist and artwork on the lock screen; play, pause, next and previous from the phone | Flare | **Done** | `media-session.js`, separate from `player.js`. |
 | 3 | **Shuffle and repeat**; review auto-next and player states | Flare | Proposed | Auto-next exists. |
 | 4 | **Listening Mode**: full screen with timed lyrics and song art | Nova (design), Flare (sync engine) | Proposed | All seven tracks already have timed lyrics. |
 | 5 | **Streaming copies of the audio** (about 5 MB per MP3 today) | Flare | Proposed | Keep the originals. |
-| 6 | **Deep links** to each song (`#track-…`) and article | Flare | Proposed | |
+| 5b | **Lyric timing gaps**: lines without a cue do not light up (Dance with Me 55/56, Leave a Light 53/60, Your Coat 50/62, Your Heart Is Loud 45/54, We Know the Words 47/59, Where the Echo Ends 31/45) | Kafeii or Nova, by ear | Proposed | `node tests/lyrics-check.mjs` checks order, overlaps and line numbers. |
+| 6 | **Deep links** to each song and article | Flare | **Done** for songs | Each song already has an anchor: `index.html#dance`, `#light`, `#coat`, `#heart`, `#words`, `#echo`, `#chase`. |
 
 ## Look and story (Nova)
 

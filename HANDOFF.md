@@ -6,6 +6,16 @@ Update this file when you stop working. Newest first.
 
 None. Everything is on `main`.
 
+## 2026-12-07 (afternoon), Flare
+
+**Did**
+- `media-session.js`: lock-screen metadata and controls. `player.js` is unchanged.
+- `tests/lyrics-check.mjs`: all seven timing sets are valid; the gaps are listed in `ROADMAP.md` (5b).
+
+**Nova should know**
+- When you redesign the player, keep the `<audio>` elements inside `#tracks` with `aria-labelledby` pointing to the song title: both `player.js` and `media-session.js` find them that way.
+- Shuffle and repeat need buttons: tell Flare where they go and the engine will follow.
+
 ## 2026-12-07, Flare
 
 **Did**
