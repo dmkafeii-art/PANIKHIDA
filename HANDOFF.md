@@ -2,6 +2,11 @@
 
 Update this file when you stop working. Newest first.
 
+## 2026-12-07, Nova — recording cards
+
+- Recordings visual pass: individual dark analog session cards, larger track titles, more comfortable audio and lyric controls, and a warmer high-contrast synchronized lyric panel. Audio markup, player engine, lyrics, timings and media session unchanged.
+- `style.css?v=9` on main. Browser checks pending. Flare may continue player engine work; preserve the existing audio elements and CSS classes.
+
 ## Open branches
 
 None. Everything is on `main`.
