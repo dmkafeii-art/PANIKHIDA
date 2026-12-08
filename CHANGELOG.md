@@ -2,6 +2,10 @@
 
 Changes visitors would notice, newest first.
 
+## 2026-12-08
+
+- New York by Night: updated Vyse Vane’s portrait with shorter, tousled hair and a closer likeness to his casting reference. (Nova)
+
 ## 2026-12-07
 
 - New York by Night: refined Vyse’s portrait and added his Nature, Demeanor, and Verity’s name to his coterie profile. (Nova)
