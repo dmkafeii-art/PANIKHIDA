@@ -4,6 +4,8 @@ Changes visitors would notice, newest first.
 
 ## 2026-12-07
 
+- New York by Night: confirmed standing for Amparo, Úlfrik and Rui in the favors ledger. Added Vyse’s portrait and four illustrations for The City. (Nova)
+
 - New York by Night: the coterie's Lasombra now has a name, Vyse Vane, a hacker who goes by V.V., with what he is known for, what he wants and the twin sister he lost. (Flare)
 - Songs start faster and use 28% less data: the player streams lighter copies of the recordings, with the originals as a fallback. (Flare)
 - Recordings visual pass: individual dark analog session cards, larger track titles, more comfortable audio and lyric controls, and a warmer high-contrast synchronized lyric panel. Audio markup, player engine, lyrics, timings and media session unchanged. (Nova)

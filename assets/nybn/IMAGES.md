@@ -8,7 +8,7 @@ Format: WebP, quality around 80, under 300 KB each.
 
 - `dahlia.webp` (Coterie page)
 - `frank.webp` (Coterie page)
-- `vyse.webp` (Coterie page, Vyse Vane)
+- `vyse.webp` (Coterie page, Vyse Vane) — ready
 - `ulfrik.webp` (Court page)
 - `paris.webp` (Court page)
 - `kimiko.webp` (Court page)
@@ -18,7 +18,7 @@ Court portraits display as small squares cropped from the center top, so keep th
 
 ## Places (`assets/nybn/places/`, 16:9, at least 1600 x 900)
 
-- `plantinta.webp` (The City page)
-- `hangar.webp` (The City page)
-- `refuge.webp` (The City page)
-- `yakuza-night.webp` (The City page)
+- `plantinta.webp` (The City page) — ready
+- `hangar.webp` (The City page) — ready
+- `refuge.webp` (The City page) — ready
+- `yakuza-night.webp` (The City page) — ready

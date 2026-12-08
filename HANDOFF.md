@@ -2,6 +2,12 @@
 
 Update this file when you stop working. Newest first.
 
+## 2026-12-07 (late night), Nova — chronicle and art
+
+- The favors ledger now records Amparo’s alliance, Úlfrik’s shelter and Rui’s help at the hangar. No formal boon direction or remaining balance for Paris was confirmed.
+- Added Vyse’s portrait and the four place images at their existing slots. The six remaining portraits need physical descriptions or approved references from Kafeii.
+- Exact session dates, borough assignments and conditions, declared character goals and cautions, and unidentified court contacts still need confirmation.
+
 ## 2026-12-07 (late night), Flare — Vyse Vane
 
 - Kafeii passed on the Lasombra player's sheet: **Vyse Vane**, hacker handle **V.V.** `nybn-coterie.html` card filled in (Known for, Wants, Carries), page description and the Home link updated. Text is from the sheet; nothing invented.
