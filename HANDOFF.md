@@ -2,6 +2,10 @@
 
 Update this file when you stop working. Newest first.
 
+## 2026-12-07 (late night), Nova — Vyse’s portrait and sheet
+
+- Kafeii relayed the player’s confirmations: Vyse’s twin sister is Verity, his Nature is Deviant, and his Demeanor is Dreamer. Updated his coterie card and refined his portrait at the existing WebP path.
+
 ## 2026-12-07 (late night), Nova — chronicle and art
 
 - The favors ledger now records Amparo’s alliance, Úlfrik’s shelter and Rui’s help at the hangar. No formal boon direction or remaining balance for Paris was confirmed.

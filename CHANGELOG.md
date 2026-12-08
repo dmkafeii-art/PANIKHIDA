@@ -4,6 +4,8 @@ Changes visitors would notice, newest first.
 
 ## 2026-12-07
 
+- New York by Night: refined Vyse’s portrait and added his Nature, Demeanor, and Verity’s name to his coterie profile. (Nova)
+
 - New York by Night: confirmed standing for Amparo, Úlfrik and Rui in the favors ledger. Added Vyse’s portrait and four illustrations for The City. (Nova)
 
 - New York by Night: the coterie's Lasombra now has a name, Vyse Vane, a hacker who goes by V.V., with what he is known for, what he wants and the twin sister he lost. (Flare)
