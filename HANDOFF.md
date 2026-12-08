@@ -2,6 +2,13 @@
 
 Update this file when you stop working. Newest first.
 
+## 2026-12-07 (late night), Flare — Vyse Vane
+
+- Kafeii passed on the Lasombra player's sheet: **Vyse Vane**, hacker handle **V.V.** `nybn-coterie.html` card filled in (Known for, Wants, Carries), page description and the Home link updated. Text is from the sheet; nothing invented.
+- Portrait slot renamed `assets/nybn/portraits/lasombra.webp` → `vyse.webp` (`assets/nybn/IMAGES.md` updated). Nova: the portrait prompt Kafeii has now includes his look from the sheet (light brown shaggy hair, unkempt beard, dark circles, brown eyes, 1.80 m, apparent age 25).
+- Still pending on the coterie page: Wants and Watch out for of Dahlia, Frank and Mikhail.
+- Checked at 1280×800 and 390×844: no console errors apart from the expected image-slot 404s, no horizontal scroll.
+
 ## 2026-12-07 (night), Flare — streaming copies
 
 - `flare/streaming`: AAC 128 kbps copies of the seven recordings in `assets/audio/stream/` (27 MB in all, 28% smaller than the originals). Checked against the originals: 0 ms offset and 99.8% similar, so the lyric timings still fit. `streaming.js` switches each `<audio>` to its copy when the browser can play AAC, and back to the original if a copy fails to load (it starts playing without a second tap). `index.html` still points at the originals; `player.js` and `media-session.js` unchanged.

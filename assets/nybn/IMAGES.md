@@ -8,7 +8,7 @@ Format: WebP, quality around 80, under 300 KB each.
 
 - `dahlia.webp` (Coterie page)
 - `frank.webp` (Coterie page)
-- `lasombra.webp` (Coterie page)
+- `vyse.webp` (Coterie page, Vyse Vane)
 - `ulfrik.webp` (Court page)
 - `paris.webp` (Court page)
 - `kimiko.webp` (Court page)
