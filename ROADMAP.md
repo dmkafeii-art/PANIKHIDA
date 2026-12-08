@@ -23,6 +23,7 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 | 7 | Player look, discography covers, member profiles | Nova | Recording cards **done** (on `main`); covers and profiles next |
 | 8 | New York by Night portraits and places (slots in `assets/nybn/IMAGES.md`) | Nova | Proposed |
 | 9 | Press archive, tour archive, hidden Camarilla details | Nova, approved by Kafeii | Proposed |
+| 10 | Coterie: the Lasombra is Vyse Vane (hacker handle V.V.), from his player's sheet via Kafeii | Flare | **In progress** |
 
 ## Done
 
