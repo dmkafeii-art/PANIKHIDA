@@ -2,6 +2,10 @@
 
 Update this file when you stop working. Newest first.
 
+## 2026-12-08, Nova — Court and Dahlia portraits
+
+- Added Kafeii’s six court portraits to the Council and Sheriff cards. The standalone close-up is Dahlia’s Coterie image.
+
 ## 2026-12-08, Nova — Vyse’s approved portrait
 
 - Published Kafeii’s approved portrait revision in the existing Coterie slot and bumped its image URL to v3.

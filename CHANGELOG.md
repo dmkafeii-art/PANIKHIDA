@@ -4,6 +4,8 @@ Changes visitors would notice, newest first.
 
 ## 2026-12-08
 
+- New York by Night: added portraits for Dahlia, Ansel, Ramsés, Ratbag, Angel, Tusk and Marin. (Nova)
+
 - New York by Night: updated Vyse Vane’s portrait with shorter, tousled hair and a closer likeness to his casting reference. (Nova)
 
 ## 2026-12-07

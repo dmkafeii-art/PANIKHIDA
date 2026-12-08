@@ -21,7 +21,7 @@ Status: **Proposed**, **Approved**, **In progress**, **Done**.
 | # | Task | Lead | Status |
 | --- | --- | --- | --- |
 | 7 | Player look, discography covers, member profiles | Nova | Recording cards **done** (on `main`); covers and profiles next |
-| 8 | New York by Night portraits and places (slots in `assets/nybn/IMAGES.md`) | Nova | **In progress**: Vyse and four places complete. Six portraits await physical descriptions. |
+| 8 | New York by Night portraits and places (slots in `assets/nybn/IMAGES.md`) | Nova | **In progress**: Vyse, Dahlia, six court portraits and four places are complete. Frank, Úlfrik, Paris, Kimiko and Rui still await art. |
 | 9 | Press archive, tour archive, hidden Camarilla details | Nova, approved by Kafeii | Proposed |
 | 10 | Coterie: the Lasombra is Vyse Vane (hacker handle V.V.), from his player's sheet via Kafeii | Flare | **Done** |
 
